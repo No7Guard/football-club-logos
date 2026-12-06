@@ -4,7 +4,7 @@ on:
   push:
     branches: [ master, main ]
     paths:
-      - 'logos/**'
+      - 'logos/Spain - LaLiga'
       - '.github/workflows/generate-qx-icons.yml'
   workflow_dispatch:
 
