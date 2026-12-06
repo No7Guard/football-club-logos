@@ -1,0 +1,1986 @@
+{
+  "name": "Football Logos",
+  "description": "European football team logos from luukhopman/football-logos",
+  "icons": [
+    {
+      "name": "Athletic Bilbao",
+      "description": "Spain - LaLiga - Athletic Bilbao",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Athletic%20Bilbao.png"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "description": "Spain - LaLiga - Atlético de Madrid",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Atl%C3%A9tico%20de%20Madrid.png"
+    },
+    {
+      "name": "CA Osasuna",
+      "description": "Spain - LaLiga - CA Osasuna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/CA%20Osasuna.png"
+    },
+    {
+      "name": "Celta de Vigo",
+      "description": "Spain - LaLiga - Celta de Vigo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Celta%20de%20Vigo.png"
+    },
+    {
+      "name": "Deportivo A Coruña",
+      "description": "Spain - LaLiga - Deportivo A Coruña",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Deportivo%20A%20Coru%C3%B1a.png"
+    },
+    {
+      "name": "Deportivo Alavés",
+      "description": "Spain - LaLiga - Deportivo Alavés",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Deportivo%20Alav%C3%A9s.png"
+    },
+    {
+      "name": "Elche CF",
+      "description": "Spain - LaLiga - Elche CF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Elche%20CF.png"
+    },
+    {
+      "name": "FC Barcelona",
+      "description": "Spain - LaLiga - FC Barcelona",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/FC%20Barcelona.png"
+    },
+    {
+      "name": "Getafe CF",
+      "description": "Spain - LaLiga - Getafe CF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Getafe%20CF.png"
+    },
+    {
+      "name": "Levante UD",
+      "description": "Spain - LaLiga - Levante UD",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Levante%20UD.png"
+    },
+    {
+      "name": "Málaga CF",
+      "description": "Spain - LaLiga - Málaga CF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/M%C3%A1laga%20CF.png"
+    },
+    {
+      "name": "RCD Espanyol Barcelona",
+      "description": "Spain - LaLiga - RCD Espanyol Barcelona",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/RCD%20Espanyol%20Barcelona.png"
+    },
+    {
+      "name": "Racing Santander",
+      "description": "Spain - LaLiga - Racing Santander",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Racing%20Santander.png"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "description": "Spain - LaLiga - Rayo Vallecano",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Rayo%20Vallecano.png"
+    },
+    {
+      "name": "Real Betis Balompié",
+      "description": "Spain - LaLiga - Real Betis Balompié",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Real%20Betis%20Balompi%C3%A9.png"
+    },
+    {
+      "name": "Real Madrid",
+      "description": "Spain - LaLiga - Real Madrid",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Real%20Madrid.png"
+    },
+    {
+      "name": "Real Sociedad",
+      "description": "Spain - LaLiga - Real Sociedad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Real%20Sociedad.png"
+    },
+    {
+      "name": "Sevilla FC",
+      "description": "Spain - LaLiga - Sevilla FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Sevilla%20FC.png"
+    },
+    {
+      "name": "Valencia CF",
+      "description": "Spain - LaLiga - Valencia CF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Valencia%20CF.png"
+    },
+    {
+      "name": "Villarreal CF",
+      "description": "Spain - LaLiga - Villarreal CF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Spain%20-%20LaLiga/Villarreal%20CF.png"
+    },
+    {
+      "name": "AJ Auxerre",
+      "description": "France - Ligue 1 - AJ Auxerre",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/AJ%20Auxerre.png"
+    },
+    {
+      "name": "AS Monaco",
+      "description": "France - Ligue 1 - AS Monaco",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/AS%20Monaco.png"
+    },
+    {
+      "name": "Angers SCO",
+      "description": "France - Ligue 1 - Angers SCO",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Angers%20SCO.png"
+    },
+    {
+      "name": "ESTAC Troyes",
+      "description": "France - Ligue 1 - ESTAC Troyes",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/ESTAC%20Troyes.png"
+    },
+    {
+      "name": "FC Lorient",
+      "description": "France - Ligue 1 - FC Lorient",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/FC%20Lorient.png"
+    },
+    {
+      "name": "FC Toulouse",
+      "description": "France - Ligue 1 - FC Toulouse",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/FC%20Toulouse.png"
+    },
+    {
+      "name": "LOSC Lille",
+      "description": "France - Ligue 1 - LOSC Lille",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/LOSC%20Lille.png"
+    },
+    {
+      "name": "Le Havre AC",
+      "description": "France - Ligue 1 - Le Havre AC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Le%20Havre%20AC.png"
+    },
+    {
+      "name": "Le Mans FC",
+      "description": "France - Ligue 1 - Le Mans FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Le%20Mans%20FC.png"
+    },
+    {
+      "name": "OGC Nice",
+      "description": "France - Ligue 1 - OGC Nice",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/OGC%20Nice.png"
+    },
+    {
+      "name": "Olympique Lyon",
+      "description": "France - Ligue 1 - Olympique Lyon",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Olympique%20Lyon.png"
+    },
+    {
+      "name": "Olympique Marseille",
+      "description": "France - Ligue 1 - Olympique Marseille",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Olympique%20Marseille.png"
+    },
+    {
+      "name": "Paris FC",
+      "description": "France - Ligue 1 - Paris FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Paris%20FC.png"
+    },
+    {
+      "name": "Paris Saint-Germain",
+      "description": "France - Ligue 1 - Paris Saint-Germain",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Paris%20Saint-Germain.png"
+    },
+    {
+      "name": "RC Lens",
+      "description": "France - Ligue 1 - RC Lens",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/RC%20Lens.png"
+    },
+    {
+      "name": "RC Strasbourg Alsace",
+      "description": "France - Ligue 1 - RC Strasbourg Alsace",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/RC%20Strasbourg%20Alsace.png"
+    },
+    {
+      "name": "Stade Brestois 29",
+      "description": "France - Ligue 1 - Stade Brestois 29",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Stade%20Brestois%2029.png"
+    },
+    {
+      "name": "Stade Rennais FC",
+      "description": "France - Ligue 1 - Stade Rennais FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/France%20-%20Ligue%201/Stade%20Rennais%20FC.png"
+    },
+    {
+      "name": "Austria Vienna",
+      "description": "Austria - Bundesliga - Austria Vienna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/Austria%20Vienna.png"
+    },
+    {
+      "name": "Grazer AK 1902",
+      "description": "Austria - Bundesliga - Grazer AK 1902",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/Grazer%20AK%201902.png"
+    },
+    {
+      "name": "LASK",
+      "description": "Austria - Bundesliga - LASK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/LASK.png"
+    },
+    {
+      "name": "Rapid Vienna",
+      "description": "Austria - Bundesliga - Rapid Vienna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/Rapid%20Vienna.png"
+    },
+    {
+      "name": "Red Bull Salzburg",
+      "description": "Austria - Bundesliga - Red Bull Salzburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/Red%20Bull%20Salzburg.png"
+    },
+    {
+      "name": "SC Austria Lustenau",
+      "description": "Austria - Bundesliga - SC Austria Lustenau",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/SC%20Austria%20Lustenau.png"
+    },
+    {
+      "name": "SCR Altach",
+      "description": "Austria - Bundesliga - SCR Altach",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/SCR%20Altach.png"
+    },
+    {
+      "name": "SK Sturm Graz",
+      "description": "Austria - Bundesliga - SK Sturm Graz",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/SK%20Sturm%20Graz.png"
+    },
+    {
+      "name": "SV Ried",
+      "description": "Austria - Bundesliga - SV Ried",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/SV%20Ried.png"
+    },
+    {
+      "name": "TSV Hartberg",
+      "description": "Austria - Bundesliga - TSV Hartberg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/TSV%20Hartberg.png"
+    },
+    {
+      "name": "WSG Tirol",
+      "description": "Austria - Bundesliga - WSG Tirol",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/WSG%20Tirol.png"
+    },
+    {
+      "name": "Wolfsberger AC",
+      "description": "Austria - Bundesliga - Wolfsberger AC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Austria%20-%20Bundesliga/Wolfsberger%20AC.png"
+    },
+    {
+      "name": "AC Horsens",
+      "description": "Denmark - Superliga - AC Horsens",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/AC%20Horsens.png"
+    },
+    {
+      "name": "Aarhus GF",
+      "description": "Denmark - Superliga - Aarhus GF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Aarhus%20GF.png"
+    },
+    {
+      "name": "Bröndby IF",
+      "description": "Denmark - Superliga - Bröndby IF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Br%C3%B6ndby%20IF.png"
+    },
+    {
+      "name": "FC Copenhagen",
+      "description": "Denmark - Superliga - FC Copenhagen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/FC%20Copenhagen.png"
+    },
+    {
+      "name": "FC Midtjylland",
+      "description": "Denmark - Superliga - FC Midtjylland",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/FC%20Midtjylland.png"
+    },
+    {
+      "name": "FC Nordsjaelland",
+      "description": "Denmark - Superliga - FC Nordsjaelland",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/FC%20Nordsjaelland.png"
+    },
+    {
+      "name": "Lyngby Boldklub",
+      "description": "Denmark - Superliga - Lyngby Boldklub",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Lyngby%20Boldklub.png"
+    },
+    {
+      "name": "Odense Boldklub",
+      "description": "Denmark - Superliga - Odense Boldklub",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Odense%20Boldklub.png"
+    },
+    {
+      "name": "Randers FC",
+      "description": "Denmark - Superliga - Randers FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Randers%20FC.png"
+    },
+    {
+      "name": "Silkeborg IF",
+      "description": "Denmark - Superliga - Silkeborg IF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Silkeborg%20IF.png"
+    },
+    {
+      "name": "Sönderjyske Fodbold",
+      "description": "Denmark - Superliga - Sönderjyske Fodbold",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/S%C3%B6nderjyske%20Fodbold.png"
+    },
+    {
+      "name": "Viborg FF",
+      "description": "Denmark - Superliga - Viborg FF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Denmark%20-%20Superliga/Viborg%20FF.png"
+    },
+    {
+      "name": "Aberdeen FC",
+      "description": "Scotland - Scottish Premiership - Aberdeen FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Aberdeen%20FC.png"
+    },
+    {
+      "name": "Celtic FC",
+      "description": "Scotland - Scottish Premiership - Celtic FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Celtic%20FC.png"
+    },
+    {
+      "name": "Dundee FC",
+      "description": "Scotland - Scottish Premiership - Dundee FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Dundee%20FC.png"
+    },
+    {
+      "name": "Dundee United FC",
+      "description": "Scotland - Scottish Premiership - Dundee United FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Dundee%20United%20FC.png"
+    },
+    {
+      "name": "Falkirk FC",
+      "description": "Scotland - Scottish Premiership - Falkirk FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Falkirk%20FC.png"
+    },
+    {
+      "name": "Heart of Midlothian FC",
+      "description": "Scotland - Scottish Premiership - Heart of Midlothian FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Heart%20of%20Midlothian%20FC.png"
+    },
+    {
+      "name": "Hibernian FC",
+      "description": "Scotland - Scottish Premiership - Hibernian FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Hibernian%20FC.png"
+    },
+    {
+      "name": "Kilmarnock FC",
+      "description": "Scotland - Scottish Premiership - Kilmarnock FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Kilmarnock%20FC.png"
+    },
+    {
+      "name": "Motherwell FC",
+      "description": "Scotland - Scottish Premiership - Motherwell FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Motherwell%20FC.png"
+    },
+    {
+      "name": "Rangers FC",
+      "description": "Scotland - Scottish Premiership - Rangers FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/Rangers%20FC.png"
+    },
+    {
+      "name": "St. Johnstone FC",
+      "description": "Scotland - Scottish Premiership - St. Johnstone FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/St.%20Johnstone%20FC.png"
+    },
+    {
+      "name": "St. Mirren FC",
+      "description": "Scotland - Scottish Premiership - St. Mirren FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Scotland%20-%20Scottish%20Premiership/St.%20Mirren%20FC.png"
+    },
+    {
+      "name": "Alanyaspor",
+      "description": "Türkiye - Süper Lig - Alanyaspor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Alanyaspor.png"
+    },
+    {
+      "name": "Amed SK",
+      "description": "Türkiye - Süper Lig - Amed SK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Amed%20SK.png"
+    },
+    {
+      "name": "Basaksehir FK",
+      "description": "Türkiye - Süper Lig - Basaksehir FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Basaksehir%20FK.png"
+    },
+    {
+      "name": "Besiktas JK",
+      "description": "Türkiye - Süper Lig - Besiktas JK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Besiktas%20JK.png"
+    },
+    {
+      "name": "Caykur Rizespor",
+      "description": "Türkiye - Süper Lig - Caykur Rizespor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Caykur%20Rizespor.png"
+    },
+    {
+      "name": "Corum FK",
+      "description": "Türkiye - Süper Lig - Corum FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Corum%20FK.png"
+    },
+    {
+      "name": "Erzurumspor FK",
+      "description": "Türkiye - Süper Lig - Erzurumspor FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Erzurumspor%20FK.png"
+    },
+    {
+      "name": "Eyüpspor",
+      "description": "Türkiye - Süper Lig - Eyüpspor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Ey%C3%BCpspor.png"
+    },
+    {
+      "name": "Fenerbahce",
+      "description": "Türkiye - Süper Lig - Fenerbahce",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Fenerbahce.png"
+    },
+    {
+      "name": "Galatasaray",
+      "description": "Türkiye - Süper Lig - Galatasaray",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Galatasaray.png"
+    },
+    {
+      "name": "Gaziantep FK",
+      "description": "Türkiye - Süper Lig - Gaziantep FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Gaziantep%20FK.png"
+    },
+    {
+      "name": "Genclerbirligi Ankara",
+      "description": "Türkiye - Süper Lig - Genclerbirligi Ankara",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Genclerbirligi%20Ankara.png"
+    },
+    {
+      "name": "Göztepe",
+      "description": "Türkiye - Süper Lig - Göztepe",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/G%C3%B6ztepe.png"
+    },
+    {
+      "name": "Kasimpasa",
+      "description": "Türkiye - Süper Lig - Kasimpasa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Kasimpasa.png"
+    },
+    {
+      "name": "Kocaelispor",
+      "description": "Türkiye - Süper Lig - Kocaelispor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Kocaelispor.png"
+    },
+    {
+      "name": "Konyaspor",
+      "description": "Türkiye - Süper Lig - Konyaspor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Konyaspor.png"
+    },
+    {
+      "name": "Samsunspor",
+      "description": "Türkiye - Süper Lig - Samsunspor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Samsunspor.png"
+    },
+    {
+      "name": "Trabzonspor",
+      "description": "Türkiye - Süper Lig - Trabzonspor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/T%C3%BCrkiye%20-%20S%C3%BCper%20Lig/Trabzonspor.png"
+    },
+    {
+      "name": "AIK",
+      "description": "Sweden - Allsvenskan - AIK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/AIK.png"
+    },
+    {
+      "name": "BK Häcken",
+      "description": "Sweden - Allsvenskan - BK Häcken",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/BK%20H%C3%A4cken.png"
+    },
+    {
+      "name": "Degerfors IF",
+      "description": "Sweden - Allsvenskan - Degerfors IF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Degerfors%20IF.png"
+    },
+    {
+      "name": "Djurgårdens IF",
+      "description": "Sweden - Allsvenskan - Djurgårdens IF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Djurg%C3%A5rdens%20IF.png"
+    },
+    {
+      "name": "GAIS",
+      "description": "Sweden - Allsvenskan - GAIS",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/GAIS.png"
+    },
+    {
+      "name": "Halmstads BK",
+      "description": "Sweden - Allsvenskan - Halmstads BK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Halmstads%20BK.png"
+    },
+    {
+      "name": "Hammarby IF",
+      "description": "Sweden - Allsvenskan - Hammarby IF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Hammarby%20IF.png"
+    },
+    {
+      "name": "IF Brommapojkarna",
+      "description": "Sweden - Allsvenskan - IF Brommapojkarna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/IF%20Brommapojkarna.png"
+    },
+    {
+      "name": "IF Elfsborg",
+      "description": "Sweden - Allsvenskan - IF Elfsborg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/IF%20Elfsborg.png"
+    },
+    {
+      "name": "IFK Göteborg",
+      "description": "Sweden - Allsvenskan - IFK Göteborg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/IFK%20G%C3%B6teborg.png"
+    },
+    {
+      "name": "IK Sirius",
+      "description": "Sweden - Allsvenskan - IK Sirius",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/IK%20Sirius.png"
+    },
+    {
+      "name": "Kalmar FF",
+      "description": "Sweden - Allsvenskan - Kalmar FF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Kalmar%20FF.png"
+    },
+    {
+      "name": "Malmö FF",
+      "description": "Sweden - Allsvenskan - Malmö FF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Malm%C3%B6%20FF.png"
+    },
+    {
+      "name": "Mjällby AIF",
+      "description": "Sweden - Allsvenskan - Mjällby AIF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/Mj%C3%A4llby%20AIF.png"
+    },
+    {
+      "name": "Västerås SK",
+      "description": "Sweden - Allsvenskan - Västerås SK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/V%C3%A4ster%C3%A5s%20SK.png"
+    },
+    {
+      "name": "Örgryte IS",
+      "description": "Sweden - Allsvenskan - Örgryte IS",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Sweden%20-%20Allsvenskan/%C3%96rgryte%20IS.png"
+    },
+    {
+      "name": "GNK Dinamo Zagreb",
+      "description": "Croatia - SuperSport HNL - GNK Dinamo Zagreb",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/GNK%20Dinamo%20Zagreb.png"
+    },
+    {
+      "name": "HNK Gorica",
+      "description": "Croatia - SuperSport HNL - HNK Gorica",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/HNK%20Gorica.png"
+    },
+    {
+      "name": "HNK Hajduk Split",
+      "description": "Croatia - SuperSport HNL - HNK Hajduk Split",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/HNK%20Hajduk%20Split.png"
+    },
+    {
+      "name": "HNK Rijeka",
+      "description": "Croatia - SuperSport HNL - HNK Rijeka",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/HNK%20Rijeka.png"
+    },
+    {
+      "name": "NK Istra 1961",
+      "description": "Croatia - SuperSport HNL - NK Istra 1961",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/NK%20Istra%201961.png"
+    },
+    {
+      "name": "NK Lokomotiva Zagreb",
+      "description": "Croatia - SuperSport HNL - NK Lokomotiva Zagreb",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/NK%20Lokomotiva%20Zagreb.png"
+    },
+    {
+      "name": "NK Osijek",
+      "description": "Croatia - SuperSport HNL - NK Osijek",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/NK%20Osijek.png"
+    },
+    {
+      "name": "NK Rudes",
+      "description": "Croatia - SuperSport HNL - NK Rudes",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/NK%20Rudes.png"
+    },
+    {
+      "name": "NK Varazdin",
+      "description": "Croatia - SuperSport HNL - NK Varazdin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/NK%20Varazdin.png"
+    },
+    {
+      "name": "Slaven Belupo Koprivnica",
+      "description": "Croatia - SuperSport HNL - Slaven Belupo Koprivnica",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Croatia%20-%20SuperSport%20HNL/Slaven%20Belupo%20Koprivnica.png"
+    },
+    {
+      "name": "ACSC FC Arges",
+      "description": "Romania - SuperLiga - ACSC FC Arges",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/ACSC%20FC%20Arges.png"
+    },
+    {
+      "name": "CFR Cluj",
+      "description": "Romania - SuperLiga - CFR Cluj",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/CFR%20Cluj.png"
+    },
+    {
+      "name": "Corvinul Hunedoara",
+      "description": "Romania - SuperLiga - Corvinul Hunedoara",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/Corvinul%20Hunedoara.png"
+    },
+    {
+      "name": "FC Botosani",
+      "description": "Romania - SuperLiga - FC Botosani",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FC%20Botosani.png"
+    },
+    {
+      "name": "FC Dinamo 1948",
+      "description": "Romania - SuperLiga - FC Dinamo 1948",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FC%20Dinamo%201948.png"
+    },
+    {
+      "name": "FC Rapid 1923",
+      "description": "Romania - SuperLiga - FC Rapid 1923",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FC%20Rapid%201923.png"
+    },
+    {
+      "name": "FC Universitatea Cluj",
+      "description": "Romania - SuperLiga - FC Universitatea Cluj",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FC%20Universitatea%20Cluj.png"
+    },
+    {
+      "name": "FC Voluntari",
+      "description": "Romania - SuperLiga - FC Voluntari",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FC%20Voluntari.png"
+    },
+    {
+      "name": "FCSB",
+      "description": "Romania - SuperLiga - FCSB",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FCSB.png"
+    },
+    {
+      "name": "FCV Farul Constanta",
+      "description": "Romania - SuperLiga - FCV Farul Constanta",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FCV%20Farul%20Constanta.png"
+    },
+    {
+      "name": "FK Csikszereda Miercurea Ciuc",
+      "description": "Romania - SuperLiga - FK Csikszereda Miercurea Ciuc",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/FK%20Csikszereda%20Miercurea%20Ciuc.png"
+    },
+    {
+      "name": "Petrolul Ploiesti",
+      "description": "Romania - SuperLiga - Petrolul Ploiesti",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/Petrolul%20Ploiesti.png"
+    },
+    {
+      "name": "SC Otelul Galati",
+      "description": "Romania - SuperLiga - SC Otelul Galati",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/SC%20Otelul%20Galati.png"
+    },
+    {
+      "name": "Sepsi OSK Sf. Gheorghe",
+      "description": "Romania - SuperLiga - Sepsi OSK Sf. Gheorghe",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/Sepsi%20OSK%20Sf.%20Gheorghe.png"
+    },
+    {
+      "name": "UTA Arad",
+      "description": "Romania - SuperLiga - UTA Arad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/UTA%20Arad.png"
+    },
+    {
+      "name": "Universitatea Craiova",
+      "description": "Romania - SuperLiga - Universitatea Craiova",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Romania%20-%20SuperLiga/Universitatea%20Craiova.png"
+    },
+    {
+      "name": "ADO Den Haag",
+      "description": "Netherlands - Eredivisie - ADO Den Haag",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/ADO%20Den%20Haag.png"
+    },
+    {
+      "name": "AZ Alkmaar",
+      "description": "Netherlands - Eredivisie - AZ Alkmaar",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/AZ%20Alkmaar.png"
+    },
+    {
+      "name": "Ajax Amsterdam",
+      "description": "Netherlands - Eredivisie - Ajax Amsterdam",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Ajax%20Amsterdam.png"
+    },
+    {
+      "name": "Excelsior Rotterdam",
+      "description": "Netherlands - Eredivisie - Excelsior Rotterdam",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Excelsior%20Rotterdam.png"
+    },
+    {
+      "name": "FC Groningen",
+      "description": "Netherlands - Eredivisie - FC Groningen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/FC%20Groningen.png"
+    },
+    {
+      "name": "FC Twente Enschede",
+      "description": "Netherlands - Eredivisie - FC Twente Enschede",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/FC%20Twente%20Enschede.png"
+    },
+    {
+      "name": "FC Utrecht",
+      "description": "Netherlands - Eredivisie - FC Utrecht",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/FC%20Utrecht.png"
+    },
+    {
+      "name": "Feyenoord Rotterdam",
+      "description": "Netherlands - Eredivisie - Feyenoord Rotterdam",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Feyenoord%20Rotterdam.png"
+    },
+    {
+      "name": "Fortuna Sittard",
+      "description": "Netherlands - Eredivisie - Fortuna Sittard",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Fortuna%20Sittard.png"
+    },
+    {
+      "name": "Go Ahead Eagles",
+      "description": "Netherlands - Eredivisie - Go Ahead Eagles",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Go%20Ahead%20Eagles.png"
+    },
+    {
+      "name": "NEC Nijmegen",
+      "description": "Netherlands - Eredivisie - NEC Nijmegen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/NEC%20Nijmegen.png"
+    },
+    {
+      "name": "PEC Zwolle",
+      "description": "Netherlands - Eredivisie - PEC Zwolle",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/PEC%20Zwolle.png"
+    },
+    {
+      "name": "PSV Eindhoven",
+      "description": "Netherlands - Eredivisie - PSV Eindhoven",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/PSV%20Eindhoven.png"
+    },
+    {
+      "name": "SC Cambuur Leeuwarden",
+      "description": "Netherlands - Eredivisie - SC Cambuur Leeuwarden",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Cambuur%20Leeuwarden.png"
+    },
+    {
+      "name": "SC Heerenveen",
+      "description": "Netherlands - Eredivisie - SC Heerenveen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Heerenveen.png"
+    },
+    {
+      "name": "SC Telstar",
+      "description": "Netherlands - Eredivisie - SC Telstar",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/SC%20Telstar.png"
+    },
+    {
+      "name": "Sparta Rotterdam",
+      "description": "Netherlands - Eredivisie - Sparta Rotterdam",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Sparta%20Rotterdam.png"
+    },
+    {
+      "name": "Willem II Tilburg",
+      "description": "Netherlands - Eredivisie - Willem II Tilburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Netherlands%20-%20Eredivisie/Willem%20II%20Tilburg.png"
+    },
+    {
+      "name": "1.FC Slovacko",
+      "description": "Czech Republic - Chance Liga - 1.FC Slovacko",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/1.FC%20Slovacko.png"
+    },
+    {
+      "name": "AC Sparta Prague",
+      "description": "Czech Republic - Chance Liga - AC Sparta Prague",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/AC%20Sparta%20Prague.png"
+    },
+    {
+      "name": "Bohemians Prague 1905",
+      "description": "Czech Republic - Chance Liga - Bohemians Prague 1905",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/Bohemians%20Prague%201905.png"
+    },
+    {
+      "name": "FC Banik Ostrava",
+      "description": "Czech Republic - Chance Liga - FC Banik Ostrava",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Banik%20Ostrava.png"
+    },
+    {
+      "name": "FC Hradec Kralove",
+      "description": "Czech Republic - Chance Liga - FC Hradec Kralove",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Hradec%20Kralove.png"
+    },
+    {
+      "name": "FC Slovan Liberec",
+      "description": "Czech Republic - Chance Liga - FC Slovan Liberec",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Slovan%20Liberec.png"
+    },
+    {
+      "name": "FC Viktoria Plzen",
+      "description": "Czech Republic - Chance Liga - FC Viktoria Plzen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Viktoria%20Plzen.png"
+    },
+    {
+      "name": "FC Zbrojovka Brno",
+      "description": "Czech Republic - Chance Liga - FC Zbrojovka Brno",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Zbrojovka%20Brno.png"
+    },
+    {
+      "name": "FC Zlin",
+      "description": "Czech Republic - Chance Liga - FC Zlin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FC%20Zlin.png"
+    },
+    {
+      "name": "FK Jablonec",
+      "description": "Czech Republic - Chance Liga - FK Jablonec",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Jablonec.png"
+    },
+    {
+      "name": "FK Mlada Boleslav",
+      "description": "Czech Republic - Chance Liga - FK Mlada Boleslav",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Mlada%20Boleslav.png"
+    },
+    {
+      "name": "FK Pardubice",
+      "description": "Czech Republic - Chance Liga - FK Pardubice",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Pardubice.png"
+    },
+    {
+      "name": "FK Teplice",
+      "description": "Czech Republic - Chance Liga - FK Teplice",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/FK%20Teplice.png"
+    },
+    {
+      "name": "SK Artis Brno",
+      "description": "Czech Republic - Chance Liga - SK Artis Brno",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/SK%20Artis%20Brno.png"
+    },
+    {
+      "name": "SK Sigma Olomouc",
+      "description": "Czech Republic - Chance Liga - SK Sigma Olomouc",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/SK%20Sigma%20Olomouc.png"
+    },
+    {
+      "name": "SK Slavia Prague",
+      "description": "Czech Republic - Chance Liga - SK Slavia Prague",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Czech%20Republic%20-%20Chance%20Liga/SK%20Slavia%20Prague.png"
+    },
+    {
+      "name": "Cercle Brugge",
+      "description": "Belgium - Jupiler Pro League - Cercle Brugge",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Cercle%20Brugge.png"
+    },
+    {
+      "name": "Club Brugge KV",
+      "description": "Belgium - Jupiler Pro League - Club Brugge KV",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Club%20Brugge%20KV.png"
+    },
+    {
+      "name": "KAA Gent",
+      "description": "Belgium - Jupiler Pro League - KAA Gent",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/KAA%20Gent.png"
+    },
+    {
+      "name": "KRC Genk",
+      "description": "Belgium - Jupiler Pro League - KRC Genk",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/KRC%20Genk.png"
+    },
+    {
+      "name": "KV Kortrijk",
+      "description": "Belgium - Jupiler Pro League - KV Kortrijk",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/KV%20Kortrijk.png"
+    },
+    {
+      "name": "KV Mechelen",
+      "description": "Belgium - Jupiler Pro League - KV Mechelen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/KV%20Mechelen.png"
+    },
+    {
+      "name": "KVC Westerlo",
+      "description": "Belgium - Jupiler Pro League - KVC Westerlo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/KVC%20Westerlo.png"
+    },
+    {
+      "name": "Lommel SK",
+      "description": "Belgium - Jupiler Pro League - Lommel SK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Lommel%20SK.png"
+    },
+    {
+      "name": "Oud-Heverlee Leuven",
+      "description": "Belgium - Jupiler Pro League - Oud-Heverlee Leuven",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Oud-Heverlee%20Leuven.png"
+    },
+    {
+      "name": "RAAL La Louvière",
+      "description": "Belgium - Jupiler Pro League - RAAL La Louvière",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/RAAL%20La%20Louvi%C3%A8re.png"
+    },
+    {
+      "name": "RSC Anderlecht",
+      "description": "Belgium - Jupiler Pro League - RSC Anderlecht",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/RSC%20Anderlecht.png"
+    },
+    {
+      "name": "Royal Antwerp FC",
+      "description": "Belgium - Jupiler Pro League - Royal Antwerp FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Royal%20Antwerp%20FC.png"
+    },
+    {
+      "name": "Royal Charleroi SC",
+      "description": "Belgium - Jupiler Pro League - Royal Charleroi SC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Royal%20Charleroi%20SC.png"
+    },
+    {
+      "name": "SK Beveren",
+      "description": "Belgium - Jupiler Pro League - SK Beveren",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/SK%20Beveren.png"
+    },
+    {
+      "name": "Sint-Truidense VV",
+      "description": "Belgium - Jupiler Pro League - Sint-Truidense VV",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Sint-Truidense%20VV.png"
+    },
+    {
+      "name": "Standard Liège",
+      "description": "Belgium - Jupiler Pro League - Standard Liège",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Standard%20Li%C3%A8ge.png"
+    },
+    {
+      "name": "Union Saint-Gilloise",
+      "description": "Belgium - Jupiler Pro League - Union Saint-Gilloise",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Union%20Saint-Gilloise.png"
+    },
+    {
+      "name": "Zulte Waregem",
+      "description": "Belgium - Jupiler Pro League - Zulte Waregem",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Belgium%20-%20Jupiler%20Pro%20League/Zulte%20Waregem.png"
+    },
+    {
+      "name": "AE Kifisia",
+      "description": "Greece - Super League 1 - AE Kifisia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/AE%20Kifisia.png"
+    },
+    {
+      "name": "AEK Athens",
+      "description": "Greece - Super League 1 - AEK Athens",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/AEK%20Athens.png"
+    },
+    {
+      "name": "Aris Thessaloniki",
+      "description": "Greece - Super League 1 - Aris Thessaloniki",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Aris%20Thessaloniki.png"
+    },
+    {
+      "name": "Asteras Aktor",
+      "description": "Greece - Super League 1 - Asteras Aktor",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Asteras%20Aktor.png"
+    },
+    {
+      "name": "Atromitos Athens",
+      "description": "Greece - Super League 1 - Atromitos Athens",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Atromitos%20Athens.png"
+    },
+    {
+      "name": "Iraklis Thessaloniki",
+      "description": "Greece - Super League 1 - Iraklis Thessaloniki",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Iraklis%20Thessaloniki.png"
+    },
+    {
+      "name": "Kalamata FC",
+      "description": "Greece - Super League 1 - Kalamata FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Kalamata%20FC.png"
+    },
+    {
+      "name": "Levadiakos",
+      "description": "Greece - Super League 1 - Levadiakos",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Levadiakos.png"
+    },
+    {
+      "name": "OFI Crete",
+      "description": "Greece - Super League 1 - OFI Crete",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/OFI%20Crete.png"
+    },
+    {
+      "name": "Olympiacos Piraeus",
+      "description": "Greece - Super League 1 - Olympiacos Piraeus",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Olympiacos%20Piraeus.png"
+    },
+    {
+      "name": "PAOK Thessaloniki",
+      "description": "Greece - Super League 1 - PAOK Thessaloniki",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/PAOK%20Thessaloniki.png"
+    },
+    {
+      "name": "Panathinaikos",
+      "description": "Greece - Super League 1 - Panathinaikos",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Panathinaikos.png"
+    },
+    {
+      "name": "Panetolikos",
+      "description": "Greece - Super League 1 - Panetolikos",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Panetolikos.png"
+    },
+    {
+      "name": "Volos NFC",
+      "description": "Greece - Super League 1 - Volos NFC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Greece%20-%20Super%20League%201/Volos%20NFC.png"
+    },
+    {
+      "name": "Akhmat Grozny",
+      "description": "Russia - Premier Liga - Akhmat Grozny",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Akhmat%20Grozny.png"
+    },
+    {
+      "name": "Akron Tolyatti",
+      "description": "Russia - Premier Liga - Akron Tolyatti",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Akron%20Tolyatti.png"
+    },
+    {
+      "name": "Baltika Kaliningrad",
+      "description": "Russia - Premier Liga - Baltika Kaliningrad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Baltika%20Kaliningrad.png"
+    },
+    {
+      "name": "CSKA Moscow",
+      "description": "Russia - Premier Liga - CSKA Moscow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/CSKA%20Moscow.png"
+    },
+    {
+      "name": "Dinamo Makhachkala",
+      "description": "Russia - Premier Liga - Dinamo Makhachkala",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Dinamo%20Makhachkala.png"
+    },
+    {
+      "name": "Dynamo Moscow",
+      "description": "Russia - Premier Liga - Dynamo Moscow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Dynamo%20Moscow.png"
+    },
+    {
+      "name": "FC Krasnodar",
+      "description": "Russia - Premier Liga - FC Krasnodar",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/FC%20Krasnodar.png"
+    },
+    {
+      "name": "FC Orenburg",
+      "description": "Russia - Premier Liga - FC Orenburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/FC%20Orenburg.png"
+    },
+    {
+      "name": "FC Rostov",
+      "description": "Russia - Premier Liga - FC Rostov",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/FC%20Rostov.png"
+    },
+    {
+      "name": "Fakel Voronezh",
+      "description": "Russia - Premier Liga - Fakel Voronezh",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Fakel%20Voronezh.png"
+    },
+    {
+      "name": "Krylya Sovetov Samara",
+      "description": "Russia - Premier Liga - Krylya Sovetov Samara",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Krylya%20Sovetov%20Samara.png"
+    },
+    {
+      "name": "Lokomotiv Moscow",
+      "description": "Russia - Premier Liga - Lokomotiv Moscow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Lokomotiv%20Moscow.png"
+    },
+    {
+      "name": "Rodina Moscow",
+      "description": "Russia - Premier Liga - Rodina Moscow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Rodina%20Moscow.png"
+    },
+    {
+      "name": "Rubin Kazan",
+      "description": "Russia - Premier Liga - Rubin Kazan",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Rubin%20Kazan.png"
+    },
+    {
+      "name": "Spartak Moscow",
+      "description": "Russia - Premier Liga - Spartak Moscow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Spartak%20Moscow.png"
+    },
+    {
+      "name": "Zenit St. Petersburg",
+      "description": "Russia - Premier Liga - Zenit St. Petersburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Russia%20-%20Premier%20Liga/Zenit%20St.%20Petersburg.png"
+    },
+    {
+      "name": "Académico Viseu FC",
+      "description": "Portugal - Liga Portugal - Académico Viseu FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Acad%C3%A9mico%20Viseu%20FC.png"
+    },
+    {
+      "name": "CD Nacional",
+      "description": "Portugal - Liga Portugal - CD Nacional",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/CD%20Nacional.png"
+    },
+    {
+      "name": "CD Santa Clara",
+      "description": "Portugal - Liga Portugal - CD Santa Clara",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/CD%20Santa%20Clara.png"
+    },
+    {
+      "name": "CF Estrela Amadora",
+      "description": "Portugal - Liga Portugal - CF Estrela Amadora",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/CF%20Estrela%20Amadora.png"
+    },
+    {
+      "name": "CS Marítimo",
+      "description": "Portugal - Liga Portugal - CS Marítimo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/CS%20Mar%C3%ADtimo.png"
+    },
+    {
+      "name": "Casa Pia AC",
+      "description": "Portugal - Liga Portugal - Casa Pia AC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Casa%20Pia%20AC.png"
+    },
+    {
+      "name": "FC Alverca",
+      "description": "Portugal - Liga Portugal - FC Alverca",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Alverca.png"
+    },
+    {
+      "name": "FC Arouca",
+      "description": "Portugal - Liga Portugal - FC Arouca",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Arouca.png"
+    },
+    {
+      "name": "FC Famalicão",
+      "description": "Portugal - Liga Portugal - FC Famalicão",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Famalic%C3%A3o.png"
+    },
+    {
+      "name": "FC Porto",
+      "description": "Portugal - Liga Portugal - FC Porto",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/FC%20Porto.png"
+    },
+    {
+      "name": "GD Estoril Praia",
+      "description": "Portugal - Liga Portugal - GD Estoril Praia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/GD%20Estoril%20Praia.png"
+    },
+    {
+      "name": "Gil Vicente FC",
+      "description": "Portugal - Liga Portugal - Gil Vicente FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Gil%20Vicente%20FC.png"
+    },
+    {
+      "name": "Moreirense FC",
+      "description": "Portugal - Liga Portugal - Moreirense FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Moreirense%20FC.png"
+    },
+    {
+      "name": "Rio Ave FC",
+      "description": "Portugal - Liga Portugal - Rio Ave FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Rio%20Ave%20FC.png"
+    },
+    {
+      "name": "SC Braga",
+      "description": "Portugal - Liga Portugal - SC Braga",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/SC%20Braga.png"
+    },
+    {
+      "name": "SL Benfica",
+      "description": "Portugal - Liga Portugal - SL Benfica",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/SL%20Benfica.png"
+    },
+    {
+      "name": "Sporting CP",
+      "description": "Portugal - Liga Portugal - Sporting CP",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Sporting%20CP.png"
+    },
+    {
+      "name": "Vitória Guimarães SC",
+      "description": "Portugal - Liga Portugal - Vitória Guimarães SC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Portugal%20-%20Liga%20Portugal/Vit%C3%B3ria%20Guimar%C3%A3es%20SC.png"
+    },
+    {
+      "name": "Cracovia",
+      "description": "Poland - PKO BP Ekstraklasa - Cracovia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Cracovia.png"
+    },
+    {
+      "name": "GKS Katowice",
+      "description": "Poland - PKO BP Ekstraklasa - GKS Katowice",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/GKS%20Katowice.png"
+    },
+    {
+      "name": "Górnik Zabrze",
+      "description": "Poland - PKO BP Ekstraklasa - Górnik Zabrze",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/G%C3%B3rnik%20Zabrze.png"
+    },
+    {
+      "name": "Jagiellonia Bialystok",
+      "description": "Poland - PKO BP Ekstraklasa - Jagiellonia Bialystok",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Jagiellonia%20Bialystok.png"
+    },
+    {
+      "name": "Korona Kielce",
+      "description": "Poland - PKO BP Ekstraklasa - Korona Kielce",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Korona%20Kielce.png"
+    },
+    {
+      "name": "Lech Poznan",
+      "description": "Poland - PKO BP Ekstraklasa - Lech Poznan",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Lech%20Poznan.png"
+    },
+    {
+      "name": "Legia Warszawa",
+      "description": "Poland - PKO BP Ekstraklasa - Legia Warszawa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Legia%20Warszawa.png"
+    },
+    {
+      "name": "Motor Lublin",
+      "description": "Poland - PKO BP Ekstraklasa - Motor Lublin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Motor%20Lublin.png"
+    },
+    {
+      "name": "Piast Gliwice",
+      "description": "Poland - PKO BP Ekstraklasa - Piast Gliwice",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Piast%20Gliwice.png"
+    },
+    {
+      "name": "Pogon Szczecin",
+      "description": "Poland - PKO BP Ekstraklasa - Pogon Szczecin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Pogon%20Szczecin.png"
+    },
+    {
+      "name": "Radomiak Radom",
+      "description": "Poland - PKO BP Ekstraklasa - Radomiak Radom",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Radomiak%20Radom.png"
+    },
+    {
+      "name": "Raków Częstochowa",
+      "description": "Poland - PKO BP Ekstraklasa - Raków Częstochowa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Rak%C3%B3w%20Cz%C4%99stochowa.png"
+    },
+    {
+      "name": "Slask Wroclaw",
+      "description": "Poland - PKO BP Ekstraklasa - Slask Wroclaw",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Slask%20Wroclaw.png"
+    },
+    {
+      "name": "Widzew Lodz",
+      "description": "Poland - PKO BP Ekstraklasa - Widzew Lodz",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Widzew%20Lodz.png"
+    },
+    {
+      "name": "Wieczysta Krakow",
+      "description": "Poland - PKO BP Ekstraklasa - Wieczysta Krakow",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Wieczysta%20Krakow.png"
+    },
+    {
+      "name": "Wisla Kraków",
+      "description": "Poland - PKO BP Ekstraklasa - Wisla Kraków",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Wisla%20Krak%C3%B3w.png"
+    },
+    {
+      "name": "Wisla Plock",
+      "description": "Poland - PKO BP Ekstraklasa - Wisla Plock",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Wisla%20Plock.png"
+    },
+    {
+      "name": "Zaglebie Lubin",
+      "description": "Poland - PKO BP Ekstraklasa - Zaglebie Lubin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Poland%20-%20PKO%20BP%20Ekstraklasa/Zaglebie%20Lubin.png"
+    },
+    {
+      "name": "AC Milan",
+      "description": "Italy - Serie A - AC Milan",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/AC%20Milan.png"
+    },
+    {
+      "name": "AC Monza",
+      "description": "Italy - Serie A - AC Monza",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/AC%20Monza.png"
+    },
+    {
+      "name": "ACF Fiorentina",
+      "description": "Italy - Serie A - ACF Fiorentina",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/ACF%20Fiorentina.png"
+    },
+    {
+      "name": "AS Roma",
+      "description": "Italy - Serie A - AS Roma",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/AS%20Roma.png"
+    },
+    {
+      "name": "Atalanta BC",
+      "description": "Italy - Serie A - Atalanta BC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Atalanta%20BC.png"
+    },
+    {
+      "name": "Bologna FC 1909",
+      "description": "Italy - Serie A - Bologna FC 1909",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Bologna%20FC%201909.png"
+    },
+    {
+      "name": "Cagliari Calcio",
+      "description": "Italy - Serie A - Cagliari Calcio",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Cagliari%20Calcio.png"
+    },
+    {
+      "name": "Como 1907",
+      "description": "Italy - Serie A - Como 1907",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Como%201907.png"
+    },
+    {
+      "name": "Frosinone Calcio",
+      "description": "Italy - Serie A - Frosinone Calcio",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Frosinone%20Calcio.png"
+    },
+    {
+      "name": "Genoa CFC",
+      "description": "Italy - Serie A - Genoa CFC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Genoa%20CFC.png"
+    },
+    {
+      "name": "Inter Milan",
+      "description": "Italy - Serie A - Inter Milan",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Inter%20Milan.png"
+    },
+    {
+      "name": "Juventus FC",
+      "description": "Italy - Serie A - Juventus FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Juventus%20FC.png"
+    },
+    {
+      "name": "Parma Calcio 1913",
+      "description": "Italy - Serie A - Parma Calcio 1913",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Parma%20Calcio%201913.png"
+    },
+    {
+      "name": "SS Lazio",
+      "description": "Italy - Serie A - SS Lazio",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/SS%20Lazio.png"
+    },
+    {
+      "name": "SSC Napoli",
+      "description": "Italy - Serie A - SSC Napoli",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/SSC%20Napoli.png"
+    },
+    {
+      "name": "Torino FC",
+      "description": "Italy - Serie A - Torino FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Torino%20FC.png"
+    },
+    {
+      "name": "US Lecce",
+      "description": "Italy - Serie A - US Lecce",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/US%20Lecce.png"
+    },
+    {
+      "name": "US Sassuolo",
+      "description": "Italy - Serie A - US Sassuolo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/US%20Sassuolo.png"
+    },
+    {
+      "name": "Udinese Calcio",
+      "description": "Italy - Serie A - Udinese Calcio",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Udinese%20Calcio.png"
+    },
+    {
+      "name": "Venezia FC",
+      "description": "Italy - Serie A - Venezia FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Italy%20-%20Serie%20A/Venezia%20FC.png"
+    },
+    {
+      "name": "Bukovyna Chernivtsi",
+      "description": "Ukraine - Premier Liga - Bukovyna Chernivtsi",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Bukovyna%20Chernivtsi.png"
+    },
+    {
+      "name": "Chornomorets Odesa",
+      "description": "Ukraine - Premier Liga - Chornomorets Odesa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Chornomorets%20Odesa.png"
+    },
+    {
+      "name": "Dynamo Kyiv",
+      "description": "Ukraine - Premier Liga - Dynamo Kyiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Dynamo%20Kyiv.png"
+    },
+    {
+      "name": "Epicentr Kamyanets-Podilskyi",
+      "description": "Ukraine - Premier Liga - Epicentr Kamyanets-Podilskyi",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Epicentr%20Kamyanets-Podilskyi.png"
+    },
+    {
+      "name": "FC Kharkiv",
+      "description": "Ukraine - Premier Liga - FC Kharkiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/FC%20Kharkiv.png"
+    },
+    {
+      "name": "FC Kudrivka",
+      "description": "Ukraine - Premier Liga - FC Kudrivka",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/FC%20Kudrivka.png"
+    },
+    {
+      "name": "Karpaty Lviv",
+      "description": "Ukraine - Premier Liga - Karpaty Lviv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Karpaty%20Lviv.png"
+    },
+    {
+      "name": "Kolos Kovalivka",
+      "description": "Ukraine - Premier Liga - Kolos Kovalivka",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Kolos%20Kovalivka.png"
+    },
+    {
+      "name": "Kryvbas Kryvyi Rig",
+      "description": "Ukraine - Premier Liga - Kryvbas Kryvyi Rig",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Kryvbas%20Kryvyi%20Rig.png"
+    },
+    {
+      "name": "LNZ Cherkasy",
+      "description": "Ukraine - Premier Liga - LNZ Cherkasy",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/LNZ%20Cherkasy.png"
+    },
+    {
+      "name": "Livyi Bereg Kyiv",
+      "description": "Ukraine - Premier Liga - Livyi Bereg Kyiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Livyi%20Bereg%20Kyiv.png"
+    },
+    {
+      "name": "NK Veres Rivne",
+      "description": "Ukraine - Premier Liga - NK Veres Rivne",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/NK%20Veres%20Rivne.png"
+    },
+    {
+      "name": "Obolon Kyiv",
+      "description": "Ukraine - Premier Liga - Obolon Kyiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Obolon%20Kyiv.png"
+    },
+    {
+      "name": "Polissya Zhytomyr",
+      "description": "Ukraine - Premier Liga - Polissya Zhytomyr",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Polissya%20Zhytomyr.png"
+    },
+    {
+      "name": "Shakhtar Donetsk",
+      "description": "Ukraine - Premier Liga - Shakhtar Donetsk",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Shakhtar%20Donetsk.png"
+    },
+    {
+      "name": "Zorya Lugansk",
+      "description": "Ukraine - Premier Liga - Zorya Lugansk",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Ukraine%20-%20Premier%20Liga/Zorya%20Lugansk.png"
+    },
+    {
+      "name": "AFC Bournemouth",
+      "description": "England - Premier League - AFC Bournemouth",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/AFC%20Bournemouth.png"
+    },
+    {
+      "name": "Arsenal FC",
+      "description": "England - Premier League - Arsenal FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Arsenal%20FC.png"
+    },
+    {
+      "name": "Aston Villa",
+      "description": "England - Premier League - Aston Villa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Aston%20Villa.png"
+    },
+    {
+      "name": "Brentford FC",
+      "description": "England - Premier League - Brentford FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Brentford%20FC.png"
+    },
+    {
+      "name": "Brighton & Hove Albion",
+      "description": "England - Premier League - Brighton & Hove Albion",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Brighton%20%26%20Hove%20Albion.png"
+    },
+    {
+      "name": "Chelsea FC",
+      "description": "England - Premier League - Chelsea FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Chelsea%20FC.png"
+    },
+    {
+      "name": "Coventry City",
+      "description": "England - Premier League - Coventry City",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Coventry%20City.png"
+    },
+    {
+      "name": "Crystal Palace",
+      "description": "England - Premier League - Crystal Palace",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Crystal%20Palace.png"
+    },
+    {
+      "name": "Everton FC",
+      "description": "England - Premier League - Everton FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Everton%20FC.png"
+    },
+    {
+      "name": "Fulham FC",
+      "description": "England - Premier League - Fulham FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Fulham%20FC.png"
+    },
+    {
+      "name": "Hull City",
+      "description": "England - Premier League - Hull City",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Hull%20City.png"
+    },
+    {
+      "name": "Ipswich Town",
+      "description": "England - Premier League - Ipswich Town",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Ipswich%20Town.png"
+    },
+    {
+      "name": "Leeds United",
+      "description": "England - Premier League - Leeds United",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Leeds%20United.png"
+    },
+    {
+      "name": "Liverpool FC",
+      "description": "England - Premier League - Liverpool FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Liverpool%20FC.png"
+    },
+    {
+      "name": "Manchester City",
+      "description": "England - Premier League - Manchester City",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Manchester%20City.png"
+    },
+    {
+      "name": "Manchester United",
+      "description": "England - Premier League - Manchester United",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Manchester%20United.png"
+    },
+    {
+      "name": "Newcastle United",
+      "description": "England - Premier League - Newcastle United",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Newcastle%20United.png"
+    },
+    {
+      "name": "Nottingham Forest",
+      "description": "England - Premier League - Nottingham Forest",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Nottingham%20Forest.png"
+    },
+    {
+      "name": "Sunderland AFC",
+      "description": "England - Premier League - Sunderland AFC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Sunderland%20AFC.png"
+    },
+    {
+      "name": "Tottenham Hotspur",
+      "description": "England - Premier League - Tottenham Hotspur",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/England%20-%20Premier%20League/Tottenham%20Hotspur.png"
+    },
+    {
+      "name": "1.FC Köln",
+      "description": "Germany - Bundesliga - 1.FC Köln",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/1.FC%20K%C3%B6ln.png"
+    },
+    {
+      "name": "1.FC Union Berlin",
+      "description": "Germany - Bundesliga - 1.FC Union Berlin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/1.FC%20Union%20Berlin.png"
+    },
+    {
+      "name": "1.FSV Mainz 05",
+      "description": "Germany - Bundesliga - 1.FSV Mainz 05",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/1.FSV%20Mainz%2005.png"
+    },
+    {
+      "name": "Bayer 04 Leverkusen",
+      "description": "Germany - Bundesliga - Bayer 04 Leverkusen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Bayer%2004%20Leverkusen.png"
+    },
+    {
+      "name": "Bayern Munich",
+      "description": "Germany - Bundesliga - Bayern Munich",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Bayern%20Munich.png"
+    },
+    {
+      "name": "Borussia Dortmund",
+      "description": "Germany - Bundesliga - Borussia Dortmund",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Borussia%20Dortmund.png"
+    },
+    {
+      "name": "Borussia Mönchengladbach",
+      "description": "Germany - Bundesliga - Borussia Mönchengladbach",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Borussia%20M%C3%B6nchengladbach.png"
+    },
+    {
+      "name": "Eintracht Frankfurt",
+      "description": "Germany - Bundesliga - Eintracht Frankfurt",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Eintracht%20Frankfurt.png"
+    },
+    {
+      "name": "FC Augsburg",
+      "description": "Germany - Bundesliga - FC Augsburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/FC%20Augsburg.png"
+    },
+    {
+      "name": "FC Schalke 04",
+      "description": "Germany - Bundesliga - FC Schalke 04",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/FC%20Schalke%2004.png"
+    },
+    {
+      "name": "Hamburger SV",
+      "description": "Germany - Bundesliga - Hamburger SV",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/Hamburger%20SV.png"
+    },
+    {
+      "name": "RB Leipzig",
+      "description": "Germany - Bundesliga - RB Leipzig",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/RB%20Leipzig.png"
+    },
+    {
+      "name": "SC Freiburg",
+      "description": "Germany - Bundesliga - SC Freiburg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/SC%20Freiburg.png"
+    },
+    {
+      "name": "SC Paderborn 07",
+      "description": "Germany - Bundesliga - SC Paderborn 07",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/SC%20Paderborn%2007.png"
+    },
+    {
+      "name": "SV 07 Elversberg",
+      "description": "Germany - Bundesliga - SV 07 Elversberg",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/SV%2007%20Elversberg.png"
+    },
+    {
+      "name": "SV Werder Bremen",
+      "description": "Germany - Bundesliga - SV Werder Bremen",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/SV%20Werder%20Bremen.png"
+    },
+    {
+      "name": "TSG 1899 Hoffenheim",
+      "description": "Germany - Bundesliga - TSG 1899 Hoffenheim",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/TSG%201899%20Hoffenheim.png"
+    },
+    {
+      "name": "VfB Stuttgart",
+      "description": "Germany - Bundesliga - VfB Stuttgart",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Germany%20-%20Bundesliga/VfB%20Stuttgart.png"
+    },
+    {
+      "name": "Beitar Jerusalem",
+      "description": "Israel - Ligat ha'Al - Beitar Jerusalem",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Beitar%20Jerusalem.png"
+    },
+    {
+      "name": "Hapoel Beer Sheva",
+      "description": "Israel - Ligat ha'Al - Hapoel Beer Sheva",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Beer%20Sheva.png"
+    },
+    {
+      "name": "Hapoel Haifa",
+      "description": "Israel - Ligat ha'Al - Hapoel Haifa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Haifa.png"
+    },
+    {
+      "name": "Hapoel Jerusalem",
+      "description": "Israel - Ligat ha'Al - Hapoel Jerusalem",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Jerusalem.png"
+    },
+    {
+      "name": "Hapoel Petah Tikva",
+      "description": "Israel - Ligat ha'Al - Hapoel Petah Tikva",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Petah%20Tikva.png"
+    },
+    {
+      "name": "Hapoel Ramat Gan",
+      "description": "Israel - Ligat ha'Al - Hapoel Ramat Gan",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Ramat%20Gan.png"
+    },
+    {
+      "name": "Hapoel Tel Aviv",
+      "description": "Israel - Ligat ha'Al - Hapoel Tel Aviv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Hapoel%20Tel%20Aviv.png"
+    },
+    {
+      "name": "Ihud Bnei Sakhnin",
+      "description": "Israel - Ligat ha'Al - Ihud Bnei Sakhnin",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Ihud%20Bnei%20Sakhnin.png"
+    },
+    {
+      "name": "Ironi Kiryat Shmona",
+      "description": "Israel - Ligat ha'Al - Ironi Kiryat Shmona",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Ironi%20Kiryat%20Shmona.png"
+    },
+    {
+      "name": "Ironi Tiberias",
+      "description": "Israel - Ligat ha'Al - Ironi Tiberias",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Ironi%20Tiberias.png"
+    },
+    {
+      "name": "Maccabi Haifa",
+      "description": "Israel - Ligat ha'Al - Maccabi Haifa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Maccabi%20Haifa.png"
+    },
+    {
+      "name": "Maccabi Netanya",
+      "description": "Israel - Ligat ha'Al - Maccabi Netanya",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Maccabi%20Netanya.png"
+    },
+    {
+      "name": "Maccabi Petah Tikva",
+      "description": "Israel - Ligat ha'Al - Maccabi Petah Tikva",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Maccabi%20Petah%20Tikva.png"
+    },
+    {
+      "name": "Maccabi Tel Aviv",
+      "description": "Israel - Ligat ha'Al - Maccabi Tel Aviv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Israel%20-%20Ligat%20ha%27Al/Maccabi%20Tel%20Aviv.png"
+    },
+    {
+      "name": "Arda Kardzhali",
+      "description": "Bulgaria - efbet Liga - Arda Kardzhali",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Arda%20Kardzhali.png"
+    },
+    {
+      "name": "Botev Plovdiv",
+      "description": "Bulgaria - efbet Liga - Botev Plovdiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Botev%20Plovdiv.png"
+    },
+    {
+      "name": "Botev Vratsa",
+      "description": "Bulgaria - efbet Liga - Botev Vratsa",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Botev%20Vratsa.png"
+    },
+    {
+      "name": "CSKA 1948",
+      "description": "Bulgaria - efbet Liga - CSKA 1948",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/CSKA%201948.png"
+    },
+    {
+      "name": "CSKA Sofia",
+      "description": "Bulgaria - efbet Liga - CSKA Sofia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/CSKA%20Sofia.png"
+    },
+    {
+      "name": "Cherno More Varna",
+      "description": "Bulgaria - efbet Liga - Cherno More Varna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Cherno%20More%20Varna.png"
+    },
+    {
+      "name": "Dunav Ruse",
+      "description": "Bulgaria - efbet Liga - Dunav Ruse",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Dunav%20Ruse.png"
+    },
+    {
+      "name": "Levski Sofia",
+      "description": "Bulgaria - efbet Liga - Levski Sofia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Levski%20Sofia.png"
+    },
+    {
+      "name": "Lokomotiv Plovdiv",
+      "description": "Bulgaria - efbet Liga - Lokomotiv Plovdiv",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Lokomotiv%20Plovdiv.png"
+    },
+    {
+      "name": "Lokomotiv Sofia",
+      "description": "Bulgaria - efbet Liga - Lokomotiv Sofia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Lokomotiv%20Sofia.png"
+    },
+    {
+      "name": "Ludogorets Razgrad",
+      "description": "Bulgaria - efbet Liga - Ludogorets Razgrad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Ludogorets%20Razgrad.png"
+    },
+    {
+      "name": "Septemvri Sofia",
+      "description": "Bulgaria - efbet Liga - Septemvri Sofia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Septemvri%20Sofia.png"
+    },
+    {
+      "name": "Slavia Sofia",
+      "description": "Bulgaria - efbet Liga - Slavia Sofia",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Slavia%20Sofia.png"
+    },
+    {
+      "name": "Spartak Varna",
+      "description": "Bulgaria - efbet Liga - Spartak Varna",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Bulgaria%20-%20efbet%20Liga/Spartak%20Varna.png"
+    },
+    {
+      "name": "Aalesunds FK",
+      "description": "Norway - Eliteserien - Aalesunds FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Aalesunds%20FK.png"
+    },
+    {
+      "name": "FK BodøGlimt",
+      "description": "Norway - Eliteserien - FK BodøGlimt",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/FK%20Bod%C3%B8Glimt.png"
+    },
+    {
+      "name": "Fredrikstad FK",
+      "description": "Norway - Eliteserien - Fredrikstad FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Fredrikstad%20FK.png"
+    },
+    {
+      "name": "Hamarkameratene",
+      "description": "Norway - Eliteserien - Hamarkameratene",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Hamarkameratene.png"
+    },
+    {
+      "name": "IK Start",
+      "description": "Norway - Eliteserien - IK Start",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/IK%20Start.png"
+    },
+    {
+      "name": "KFUM-Kameratene Oslo",
+      "description": "Norway - Eliteserien - KFUM-Kameratene Oslo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/KFUM-Kameratene%20Oslo.png"
+    },
+    {
+      "name": "Kristiansund BK",
+      "description": "Norway - Eliteserien - Kristiansund BK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Kristiansund%20BK.png"
+    },
+    {
+      "name": "Lillestrøm SK",
+      "description": "Norway - Eliteserien - Lillestrøm SK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Lillestr%C3%B8m%20SK.png"
+    },
+    {
+      "name": "Molde FK",
+      "description": "Norway - Eliteserien - Molde FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Molde%20FK.png"
+    },
+    {
+      "name": "Rosenborg BK",
+      "description": "Norway - Eliteserien - Rosenborg BK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Rosenborg%20BK.png"
+    },
+    {
+      "name": "SK Brann",
+      "description": "Norway - Eliteserien - SK Brann",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/SK%20Brann.png"
+    },
+    {
+      "name": "Sandefjord Fotball",
+      "description": "Norway - Eliteserien - Sandefjord Fotball",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Sandefjord%20Fotball.png"
+    },
+    {
+      "name": "Sarpsborg 08 FF",
+      "description": "Norway - Eliteserien - Sarpsborg 08 FF",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Sarpsborg%2008%20FF.png"
+    },
+    {
+      "name": "Tromsø IL",
+      "description": "Norway - Eliteserien - Tromsø IL",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Troms%C3%B8%20IL.png"
+    },
+    {
+      "name": "Viking FK",
+      "description": "Norway - Eliteserien - Viking FK",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/Viking%20FK.png"
+    },
+    {
+      "name": "Vålerenga Fotball Elite",
+      "description": "Norway - Eliteserien - Vålerenga Fotball Elite",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Norway%20-%20Eliteserien/V%C3%A5lerenga%20Fotball%20Elite.png"
+    },
+    {
+      "name": "BSC Young Boys",
+      "description": "Switzerland - Super League - BSC Young Boys",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/BSC%20Young%20Boys.png"
+    },
+    {
+      "name": "FC Basel 1893",
+      "description": "Switzerland - Super League - FC Basel 1893",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Basel%201893.png"
+    },
+    {
+      "name": "FC Lausanne-Sport",
+      "description": "Switzerland - Super League - FC Lausanne-Sport",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Lausanne-Sport.png"
+    },
+    {
+      "name": "FC Lugano",
+      "description": "Switzerland - Super League - FC Lugano",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Lugano.png"
+    },
+    {
+      "name": "FC Luzern",
+      "description": "Switzerland - Super League - FC Luzern",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Luzern.png"
+    },
+    {
+      "name": "FC Sion",
+      "description": "Switzerland - Super League - FC Sion",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Sion.png"
+    },
+    {
+      "name": "FC St. Gallen 1879",
+      "description": "Switzerland - Super League - FC St. Gallen 1879",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20St.%20Gallen%201879.png"
+    },
+    {
+      "name": "FC Thun",
+      "description": "Switzerland - Super League - FC Thun",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Thun.png"
+    },
+    {
+      "name": "FC Vaduz",
+      "description": "Switzerland - Super League - FC Vaduz",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Vaduz.png"
+    },
+    {
+      "name": "FC Zürich",
+      "description": "Switzerland - Super League - FC Zürich",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/FC%20Z%C3%BCrich.png"
+    },
+    {
+      "name": "Grasshopper Club Zurich",
+      "description": "Switzerland - Super League - Grasshopper Club Zurich",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/Grasshopper%20Club%20Zurich.png"
+    },
+    {
+      "name": "Servette FC",
+      "description": "Switzerland - Super League - Servette FC",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Switzerland%20-%20Super%20League/Servette%20FC.png"
+    },
+    {
+      "name": "FK Cukaricki",
+      "description": "Serbia - Super liga Srbije - FK Cukaricki",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Cukaricki.png"
+    },
+    {
+      "name": "FK IMT Belgrad",
+      "description": "Serbia - Super liga Srbije - FK IMT Belgrad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20IMT%20Belgrad.png"
+    },
+    {
+      "name": "FK Macva Sabac",
+      "description": "Serbia - Super liga Srbije - FK Macva Sabac",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Macva%20Sabac.png"
+    },
+    {
+      "name": "FK Mladost Lucani",
+      "description": "Serbia - Super liga Srbije - FK Mladost Lucani",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Mladost%20Lucani.png"
+    },
+    {
+      "name": "FK Novi Pazar",
+      "description": "Serbia - Super liga Srbije - FK Novi Pazar",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Novi%20Pazar.png"
+    },
+    {
+      "name": "FK Partizan Belgrade",
+      "description": "Serbia - Super liga Srbije - FK Partizan Belgrade",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Partizan%20Belgrade.png"
+    },
+    {
+      "name": "FK Radnicki 1923 Kragujevac",
+      "description": "Serbia - Super liga Srbije - FK Radnicki 1923 Kragujevac",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Radnicki%201923%20Kragujevac.png"
+    },
+    {
+      "name": "FK Radnicki Nis",
+      "description": "Serbia - Super liga Srbije - FK Radnicki Nis",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Radnicki%20Nis.png"
+    },
+    {
+      "name": "FK Radnik Surdulica",
+      "description": "Serbia - Super liga Srbije - FK Radnik Surdulica",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Radnik%20Surdulica.png"
+    },
+    {
+      "name": "FK Vojvodina Novi Sad",
+      "description": "Serbia - Super liga Srbije - FK Vojvodina Novi Sad",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Vojvodina%20Novi%20Sad.png"
+    },
+    {
+      "name": "FK Zeleznicar Pancevo",
+      "description": "Serbia - Super liga Srbije - FK Zeleznicar Pancevo",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Zeleznicar%20Pancevo.png"
+    },
+    {
+      "name": "FK Zemun",
+      "description": "Serbia - Super liga Srbije - FK Zemun",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/FK%20Zemun.png"
+    },
+    {
+      "name": "OFK Beograd",
+      "description": "Serbia - Super liga Srbije - OFK Beograd",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/OFK%20Beograd.png"
+    },
+    {
+      "name": "Red Star Belgrade",
+      "description": "Serbia - Super liga Srbije - Red Star Belgrade",
+      "url": "https://raw.githubusercontent.com/neoswxx/football-club-logos/master/logos/Serbia%20-%20Super%20liga%20Srbije/Red%20Star%20Belgrade.png"
+    }
+  ]
+}
