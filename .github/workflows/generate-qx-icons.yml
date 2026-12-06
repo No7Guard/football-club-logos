@@ -4,7 +4,7 @@ on:
   push:
     branches: [ master, main ]
     paths:
-      - 'logos/Spain - LaLiga'
+      - 'logos/**'
       - '.github/workflows/generate-qx-icons.yml'
   workflow_dispatch:
 
@@ -18,23 +18,44 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate icons JSON
+      - name: Set up Python and Pillow
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Resize PNG logos and generate icons JSON
         run: |
+          python3 -m pip install --upgrade pip Pillow
           python3 - <<'EOF'
           import json
           import os
           import urllib.parse
+          from PIL import Image
 
           repo = os.environ["GITHUB_REPOSITORY"]
           branch = os.environ.get("GITHUB_REF_NAME", "master")
           base_url = f"https://raw.githubusercontent.com/{repo}/{branch}/"
+          target_size = (128, 128)
 
           icons = []
+          resized_count = 0
+
           for root, _, files in os.walk("logos"):
               for fname in sorted(files):
                   if not fname.lower().endswith(".png"):
                       continue
-                  rel_path = os.path.normpath(os.path.join(root, fname)).replace("\\", "/")
+                  full_path = os.path.join(root, fname)
+                  try:
+                      with Image.open(full_path) as im:
+                          im = im.convert("RGBA")
+                          if im.width > target_size[0] or im.height > target_size[1]:
+                              im.thumbnail(target_size, Image.Resampling.LANCZOS)
+                              im.save(full_path, format="PNG", optimize=True)
+                              resized_count += 1
+                  except Exception as e:
+                      print(f"Skip resize for {full_path}: {e}")
+
+                  rel_path = os.path.normpath(full_path).replace("\\", "/")
                   encoded_path = "/".join(urllib.parse.quote(part) for part in rel_path.split("/"))
                   stem = os.path.splitext(fname)[0]
                   folder_tag = os.path.basename(root)
@@ -53,17 +74,17 @@ jobs:
           with open("qx-football-logos.json", "w", encoding="utf-8") as f:
               json.dump(data, f, ensure_ascii=False, indent=2)
 
-          print(f"Generated {len(icons)} icons.")
+          print(f"Resized {resized_count} images, generated {len(icons)} icons.")
           EOF
 
-      - name: Commit generated JSON
+      - name: Commit generated JSON and resized logos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f qx-football-logos.json
+          git add -f qx-football-logos.json logos
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update qx-football-logos.json"
+            git commit -m "chore: resize logos and update qx-football-logos.json"
             git push
           fi
