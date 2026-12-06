@@ -1,0 +1,72 @@
+name: Generate QX LaLiga.json for Spain - LaLiga
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'logos/Spain - LaLiga/**'
+      - '!logos/Spain - LaLiga/LaLiga.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Build LaLiga.json
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          repo = "${{ github.repository }}"
+          branch = "${{ github.ref_name }}"
+          folder = Path("logos/Spain - LaLiga")
+          exts = {".png", ".jpg", ".jpeg", ".webp", ".svg"}
+
+          encoded_folder = "/".join(quote(part) for part in folder.parts)
+          icons = []
+
+          if folder.exists():
+              for f in sorted(folder.iterdir(), key=lambda p: p.name.lower()):
+                  if f.is_file() and f.suffix.lower() in exts:
+                      icons.append({
+                          "name": f.stem,
+                          "url": f"https://raw.githubusercontent.com/{repo}/{branch}/{encoded_folder}/{quote(f.name)}"
+                      })
+
+          payload = {
+              "name": "Spain - LaLiga",
+              "description": "Quantumult X Icon Set",
+              "icons": icons
+          }
+
+          out_file = folder / "LaLiga.json"
+          out_file.write_text(
+              json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+          print(f"Generated {len(icons)} icons -> {out_file}")
+          EOF
+
+      - name: Commit and push LaLiga.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "logos/Spain - LaLiga/LaLiga.json"
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update logos/Spain - LaLiga/LaLiga.json"
+            git push
+          fi
